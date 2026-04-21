@@ -1,0 +1,5 @@
+{
+  "name": "AutiTrack",
+  "description": "App para registrar incidencias, situaciones y bienestar de personas autistas. Incluye seguimiento, generador PDF y un modo cuidador.",
+  "requestFramePermissions": []
+}
